@@ -167,11 +167,11 @@
 <!-- RECENT_REPOSITORIES_START -->
 | Repository | Language | Updated |
 |:--|:--:|:--:|
-| [ai-office](https://github.com/ReffkiAndreaPratama/ai-office) | PowerShell | 2026-11-25 |
-| [knowledge-base-implementation](https://github.com/ReffkiAndreaPratama/knowledge-base-implementation) | PHP | 2026-11-17 |
-| [cleancity-professional-esp32-wokwi](https://github.com/ReffkiAndreaPratama/cleancity-professional-esp32-wokwi) | C++ | 2026-11-13 |
-| [flood-detection-esp32-wokwi](https://github.com/ReffkiAndreaPratama/flood-detection-esp32-wokwi) | C++ | 2026-11-12 |
-| [industrialguard-esp32-wokwi](https://github.com/ReffkiAndreaPratama/industrialguard-esp32-wokwi) | C++ | 2026-11-11 |
+| [discord-economy-bot](https://github.com/ReffkiAndreaPratama/discord-economy-bot) | TypeScript | 2026-12-01 |
+| [discord-utility-bot](https://github.com/ReffkiAndreaPratama/discord-utility-bot) | TypeScript | 2026-12-01 |
+| [discord-moderation-bot](https://github.com/ReffkiAndreaPratama/discord-moderation-bot) | TypeScript | 2026-12-01 |
+| [telegram-bot](https://github.com/ReffkiAndreaPratama/telegram-bot) | TypeScript | 2026-12-01 |
+| [discord-music-bot](https://github.com/ReffkiAndreaPratama/discord-music-bot) | TypeScript | 2026-12-01 |
 <!-- RECENT_REPOSITORIES_END -->
 
 ## <a id="resources"></a>07 / EXPLORE MORE
