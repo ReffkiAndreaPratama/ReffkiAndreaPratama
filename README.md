@@ -167,11 +167,11 @@
 <!-- RECENT_REPOSITORIES_START -->
 | Repository | Language | Updated |
 |:--|:--:|:--:|
-| [discord-economy-bot](https://github.com/ReffkiAndreaPratama/discord-economy-bot) | TypeScript | 2026-12-01 |
-| [discord-utility-bot](https://github.com/ReffkiAndreaPratama/discord-utility-bot) | TypeScript | 2026-12-01 |
-| [discord-moderation-bot](https://github.com/ReffkiAndreaPratama/discord-moderation-bot) | TypeScript | 2026-12-01 |
-| [telegram-bot](https://github.com/ReffkiAndreaPratama/telegram-bot) | TypeScript | 2026-12-01 |
-| [discord-music-bot](https://github.com/ReffkiAndreaPratama/discord-music-bot) | TypeScript | 2026-12-01 |
+| [lowramandstorage](https://github.com/ReffkiAndreaPratama/lowramandstorage) | PowerShell | 2026-12-04 |
+| [win-slim](https://github.com/ReffkiAndreaPratama/win-slim) | PowerShell | 2026-12-03 |
+| [agentplex](https://github.com/ReffkiAndreaPratama/agentplex) | Python | 2026-12-03 |
+| [microgate](https://github.com/ReffkiAndreaPratama/microgate) | Go | 2026-12-03 |
+| [snipvault](https://github.com/ReffkiAndreaPratama/snipvault) | Go | 2026-12-03 |
 <!-- RECENT_REPOSITORIES_END -->
 
 ## <a id="resources"></a>07 / EXPLORE MORE
