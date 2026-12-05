@@ -167,11 +167,11 @@
 <!-- RECENT_REPOSITORIES_START -->
 | Repository | Language | Updated |
 |:--|:--:|:--:|
-| [lowramandstorage](https://github.com/ReffkiAndreaPratama/lowramandstorage) | PowerShell | 2026-12-04 |
-| [win-slim](https://github.com/ReffkiAndreaPratama/win-slim) | PowerShell | 2026-12-03 |
-| [agentplex](https://github.com/ReffkiAndreaPratama/agentplex) | Python | 2026-12-03 |
-| [microgate](https://github.com/ReffkiAndreaPratama/microgate) | Go | 2026-12-03 |
-| [snipvault](https://github.com/ReffkiAndreaPratama/snipvault) | Go | 2026-12-03 |
+| [sekolahkode](https://github.com/ReffkiAndreaPratama/sekolahkode) | JavaScript | 2026-12-05 |
+| [SI-Menejemen-barang](https://github.com/ReffkiAndreaPratama/SI-Menejemen-barang) | Blade | 2026-12-05 |
+| [simenejemenbarang](https://github.com/ReffkiAndreaPratama/simenejemenbarang) | Blade | 2026-12-05 |
+| [Rusta](https://github.com/ReffkiAndreaPratama/Rusta) | Rust | 2026-12-05 |
+| [manage-your-VPS](https://github.com/ReffkiAndreaPratama/manage-your-VPS) | TypeScript | 2026-12-05 |
 <!-- RECENT_REPOSITORIES_END -->
 
 ## <a id="resources"></a>07 / EXPLORE MORE
