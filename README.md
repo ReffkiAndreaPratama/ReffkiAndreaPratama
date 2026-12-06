@@ -167,11 +167,11 @@
 <!-- RECENT_REPOSITORIES_START -->
 | Repository | Language | Updated |
 |:--|:--:|:--:|
-| [sekolahkode](https://github.com/ReffkiAndreaPratama/sekolahkode) | JavaScript | 2026-12-05 |
-| [SI-Menejemen-barang](https://github.com/ReffkiAndreaPratama/SI-Menejemen-barang) | Blade | 2026-12-05 |
-| [simenejemenbarang](https://github.com/ReffkiAndreaPratama/simenejemenbarang) | Blade | 2026-12-05 |
-| [Rusta](https://github.com/ReffkiAndreaPratama/Rusta) | Rust | 2026-12-05 |
-| [manage-your-VPS](https://github.com/ReffkiAndreaPratama/manage-your-VPS) | TypeScript | 2026-12-05 |
+| [esp32-ir](https://github.com/ReffkiAndreaPratama/esp32-ir) | C++ | 2026-12-06 |
+| [morning-report](https://github.com/ReffkiAndreaPratama/morning-report) | PowerShell | 2026-12-06 |
+| [discovery](https://github.com/ReffkiAndreaPratama/discovery) | PowerShell | 2026-12-06 |
+| [rumah](https://github.com/ReffkiAndreaPratama/rumah) | CSS | 2026-12-06 |
+| [esp32-eink](https://github.com/ReffkiAndreaPratama/esp32-eink) | C++ | 2026-12-06 |
 <!-- RECENT_REPOSITORIES_END -->
 
 ## <a id="resources"></a>07 / EXPLORE MORE
