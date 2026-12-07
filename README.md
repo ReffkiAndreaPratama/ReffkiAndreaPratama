@@ -167,11 +167,11 @@
 <!-- RECENT_REPOSITORIES_START -->
 | Repository | Language | Updated |
 |:--|:--:|:--:|
-| [esp32-ir](https://github.com/ReffkiAndreaPratama/esp32-ir) | C++ | 2026-12-06 |
-| [morning-report](https://github.com/ReffkiAndreaPratama/morning-report) | PowerShell | 2026-12-06 |
-| [discovery](https://github.com/ReffkiAndreaPratama/discovery) | PowerShell | 2026-12-06 |
-| [rumah](https://github.com/ReffkiAndreaPratama/rumah) | CSS | 2026-12-06 |
-| [esp32-eink](https://github.com/ReffkiAndreaPratama/esp32-eink) | C++ | 2026-12-06 |
+| [media-converter](https://github.com/ReffkiAndreaPratama/media-converter) | PowerShell | 2026-12-07 |
+| [lan-game](https://github.com/ReffkiAndreaPratama/lan-game) | PowerShell | 2026-12-07 |
+| [esp32-cam-security](https://github.com/ReffkiAndreaPratama/esp32-cam-security) | C++ | 2026-12-07 |
+| [doc-summary](https://github.com/ReffkiAndreaPratama/doc-summary) | Python | 2026-12-07 |
+| [family-finance](https://github.com/ReffkiAndreaPratama/family-finance) | PowerShell | 2026-12-07 |
 <!-- RECENT_REPOSITORIES_END -->
 
 ## <a id="resources"></a>07 / EXPLORE MORE
