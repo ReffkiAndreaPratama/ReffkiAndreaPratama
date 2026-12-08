@@ -167,11 +167,11 @@
 <!-- RECENT_REPOSITORIES_START -->
 | Repository | Language | Updated |
 |:--|:--:|:--:|
-| [media-converter](https://github.com/ReffkiAndreaPratama/media-converter) | PowerShell | 2026-12-07 |
-| [lan-game](https://github.com/ReffkiAndreaPratama/lan-game) | PowerShell | 2026-12-07 |
-| [esp32-cam-security](https://github.com/ReffkiAndreaPratama/esp32-cam-security) | C++ | 2026-12-07 |
-| [doc-summary](https://github.com/ReffkiAndreaPratama/doc-summary) | Python | 2026-12-07 |
-| [family-finance](https://github.com/ReffkiAndreaPratama/family-finance) | PowerShell | 2026-12-07 |
+| [rust-projects](https://github.com/ReffkiAndreaPratama/rust-projects) | C | 2026-12-08 |
+| [mhxx-mhgu-save-manager](https://github.com/ReffkiAndreaPratama/mhxx-mhgu-save-manager) | JavaScript | 2026-12-08 |
+| [ashenfall-rpg](https://github.com/ReffkiAndreaPratama/ashenfall-rpg) | GDScript | 2026-12-08 |
+| [saas-i18n-template](https://github.com/ReffkiAndreaPratama/saas-i18n-template) | TypeScript | 2026-12-08 |
+| [20-open-source-contribution](https://github.com/ReffkiAndreaPratama/20-open-source-contribution) | Python | 2026-12-08 |
 <!-- RECENT_REPOSITORIES_END -->
 
 ## <a id="resources"></a>07 / EXPLORE MORE
