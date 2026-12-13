@@ -167,11 +167,11 @@
 <!-- RECENT_REPOSITORIES_START -->
 | Repository | Language | Updated |
 |:--|:--:|:--:|
+| [shell](https://github.com/ReffkiAndreaPratama/shell) | — | 2026-12-13 |
 | [linkhub](https://github.com/ReffkiAndreaPratama/linkhub) | PHP | 2026-12-12 |
 | [telegram-cloud-drive](https://github.com/ReffkiAndreaPratama/telegram-cloud-drive) | PowerShell | 2026-12-12 |
 | [RESERVASIKOST](https://github.com/ReffkiAndreaPratama/RESERVASIKOST) | Hack | 2026-12-11 |
 | [snapphoto](https://github.com/ReffkiAndreaPratama/snapphoto) | PHP | 2026-12-11 |
-| [ai-research-hub](https://github.com/ReffkiAndreaPratama/ai-research-hub) | TypeScript | 2026-12-10 |
 <!-- RECENT_REPOSITORIES_END -->
 
 ## <a id="resources"></a>07 / EXPLORE MORE
