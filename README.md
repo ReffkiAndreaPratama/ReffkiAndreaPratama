@@ -167,11 +167,11 @@
 <!-- RECENT_REPOSITORIES_START -->
 | Repository | Language | Updated |
 |:--|:--:|:--:|
-| [mcpc](https://github.com/ReffkiAndreaPratama/mcpc) | — | 2026-12-17 |
-| [seasons-gone-mobile](https://github.com/ReffkiAndreaPratama/seasons-gone-mobile) | GDScript | 2026-12-16 |
-| [super-robo-bros](https://github.com/ReffkiAndreaPratama/super-robo-bros) | GDScript | 2026-12-15 |
-| [shell](https://github.com/ReffkiAndreaPratama/shell) | — | 2026-12-15 |
-| [balok](https://github.com/ReffkiAndreaPratama/balok) | TypeScript | 2026-12-14 |
+| [dev-portfolio](https://github.com/ReffkiAndreaPratama/dev-portfolio) | PowerShell | 2026-12-19 |
+| [balok](https://github.com/ReffkiAndreaPratama/balok) | TypeScript | 2026-12-19 |
+| [ProfilPrerusahaan](https://github.com/ReffkiAndreaPratama/ProfilPrerusahaan) | HTML | 2026-12-19 |
+| [Ai-model](https://github.com/ReffkiAndreaPratama/Ai-model) | Python | 2026-12-19 |
+| [TO_DO_LIST](https://github.com/ReffkiAndreaPratama/TO_DO_LIST) | CSS | 2026-12-19 |
 <!-- RECENT_REPOSITORIES_END -->
 
 ## <a id="resources"></a>07 / EXPLORE MORE
